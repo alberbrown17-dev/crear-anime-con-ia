@@ -1,0 +1,7 @@
+{
+  "name": "aprendiendo-de-los-mejores",
+  "owner": { "name": "Aprendiendo de los Mejores" },
+  "plugins": [
+    { "name": "crear-anime-con-ia", "source": "./", "description": "Crea cortos y episodios de anime 2D originales paso a paso." }
+  ]
+}
