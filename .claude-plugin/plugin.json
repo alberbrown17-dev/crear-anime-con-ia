@@ -1,0 +1,9 @@
+{
+  "name": "crear-anime-con-ia",
+  "displayName": "Crear anime con IA",
+  "version": "1.0.0",
+  "description": "Crea cortos y episodios de anime 2D originales paso a paso, desde una idea o una partida grabada hasta el vídeo final con música, efectos y subtítulos.",
+  "author": { "name": "Aprendiendo de los Mejores", "url": "https://www.youtube.com/@InstintoDExito07" },
+  "license": "MIT",
+  "keywords": ["anime", "animacion", "video", "skill", "español"]
+}
